@@ -1,10 +1,10 @@
 module github.com/orange-cloudfoundry/fake-proxy-broker
 
-go 1.27
+go 1.27.4
 
 require (
 	code.cloudfoundry.org/lager v2.0.0+incompatible
-	github.com/cloudfoundry-community/gautocloud v1.9.0
+	github.com/cloudfoundry-community/gautocloud v1.10.0
 	github.com/google/uuid v1.6.0
 	github.com/goombaio/namegenerator v0.0.0-20181006234301-989e774b106e
 	github.com/pivotal-cf/brokerapi v6.4.2+incompatible
